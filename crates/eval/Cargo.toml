@@ -1,0 +1,12 @@
+[package]
+name = "l2d-eval"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+l2d-moc3.workspace = true
+
+[lints]
+workspace = true

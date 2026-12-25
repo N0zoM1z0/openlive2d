@@ -1,0 +1,17 @@
+[package]
+name = "l2d-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+l2d-moc3.workspace = true
+l2d-eval.workspace = true
+png.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

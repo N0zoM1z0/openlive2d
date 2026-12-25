@@ -1,0 +1,39 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+
+# Local build outputs, oracle runs, scratch images
+/build/
+/dist/
+
+# Never commit vendor files or anything derived byte-for-byte from them
+*.exe
+*.dll
+*.jar
+*.class
+*.onnx
+*.cabr
+
+# Reverse-engineering cache: extracted resources, decompiler output, sample models
+/re-cache/
+*.i64
+*.idb
+
+# Models and projects (vendor samples and user data; our fixtures are generated)
+*.moc3
+*.cmo3
+*.can3
+*.cmp3
+*.ctmp3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

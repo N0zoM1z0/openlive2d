@@ -1,0 +1,19 @@
+[package]
+name = "l2d-project"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+l2d-caff.workspace = true
+l2d-xml.workspace = true
+l2d-moc3.workspace = true
+l2d-play.workspace = true
+l2d-eval.workspace = true
+png.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

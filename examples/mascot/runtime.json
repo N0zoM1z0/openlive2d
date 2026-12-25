@@ -1,0 +1,8 @@
+[
+  {"do": "add_files", "files": ["motions/idle.motion3.json"], "group": "Idle"},
+  {"do": "add_files", "files": ["motions/hello.motion3.json"], "group": "TapBody"},
+  {"do": "set_expression", "name": "Happy", "parameters": {"ParamEyeLOpen": 0, "ParamEyeROpen": 0, "ParamEyeLSmile": 1, "ParamEyeRSmile": 1, "ParamMouthForm": 1, "ParamMouthOpenY": 0.7, "ParamCheek": 1, "ParamBrowLY": 0.6, "ParamBrowRY": 0.6}},
+  {"do": "set_expression", "name": "Angry", "parameters": {"ParamBrowLAngle": -1, "ParamBrowRAngle": -1, "ParamBrowLForm": -1, "ParamBrowRForm": -1, "ParamBrowLY": -0.7, "ParamBrowRY": -0.7, "ParamMouthForm": -1}},
+  {"do": "set_expression", "name": "Surprised", "parameters": {"ParamBrowLY": 1, "ParamBrowRY": 1, "ParamMouthOpenY": 0.8, "ParamMouthForm": -0.4}},
+  {"do": "set_expression", "name": "Sleepy", "parameters": {"ParamEyeLOpen": 0.35, "ParamEyeROpen": 0.35, "ParamBrowLY": -0.5, "ParamBrowRY": -0.5, "ParamMouthForm": -0.2}}
+]

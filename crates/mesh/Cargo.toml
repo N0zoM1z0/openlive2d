@@ -1,0 +1,15 @@
+[package]
+name = "l2d-mesh"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+l2d-xml.workspace = true
+png.workspace = true
+
+[lints]
+workspace = true

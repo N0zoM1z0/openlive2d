@@ -1,0 +1,26 @@
+[package]
+name = "l2d-edit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+l2d-moc2.workspace = true
+l2d-caff.workspace = true
+l2d-eval.workspace = true
+l2d-mesh.workspace = true
+l2d-moc3.workspace = true
+l2d-net.workspace = true
+l2d-play.workspace = true
+l2d-project.workspace = true
+l2d-psd.workspace = true
+l2d-render.workspace = true
+l2d-xml.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+l2d-svg.workspace = true
+
+[lints]
+workspace = true

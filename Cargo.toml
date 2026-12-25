@@ -1,0 +1,53 @@
+[workspace]
+resolver = "2"
+members = ["crates/caff", "crates/xml", "crates/moc2", "crates/moc3", "crates/eval", "crates/render", "crates/play", "crates/psd", "crates/mesh", "crates/net", "crates/project", "crates/edit", "crates/web", "crates/cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/N0zoM1z0/openlive2d"
+rust-version = "1.88"
+
+[workspace.dependencies]
+l2d-caff = { path = "crates/caff" }
+l2d-xml = { path = "crates/xml" }
+l2d-moc2 = { path = "crates/moc2" }
+l2d-moc3 = { path = "crates/moc3" }
+l2d-eval = { path = "crates/eval" }
+l2d-render = { path = "crates/render" }
+l2d-play = { path = "crates/play" }
+l2d-psd = { path = "crates/psd" }
+l2d-svg = { path = "crates/svg" }
+l2d-mesh = { path = "crates/mesh" }
+l2d-net = { path = "crates/net" }
+l2d-project = { path = "crates/project" }
+l2d-edit = { path = "crates/edit" }
+crc32fast = "1"
+flate2 = "1"
+matrixmultiply = "0.3"
+png = "0.17"
+gif = "0.14"
+color_quant = "1"
+resvg = { version = "0.45", default-features = false, features = ["raster-images"] }
+serde = "1"
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+# Release builds only (debug target folders grow to gigabytes).
+[profile.release]
+opt-level = 3
+codegen-units = 4
+debug = false
+strip = "debuginfo"
+
+# The WebAssembly file of crates/web: small
+[profile.web]
+inherits = "release"
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

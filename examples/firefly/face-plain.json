@@ -1,0 +1,5 @@
+[
+  {"do": "turn", "objects": ["FaceWarp"], "ball": [800, 742, 420, 520, 300], "centre": [800, 802], "range": [10, 9]},
+  {"do": "turn", "objects": ["EyeLWarp", "EyeRWarp", "EyebrowLWarp", "EyebrowRWarp", "MouthWarp"], "ball": [800, 742, 420, 520, 300], "offset": 10, "centre": [800, 802], "range": [10, 9]},
+  {"do": "turn", "objects": ["NoseWarp"], "ball": [800, 742, 420, 520, 300], "offset": 40, "centre": [800, 802], "range": [10, 9]}
+]

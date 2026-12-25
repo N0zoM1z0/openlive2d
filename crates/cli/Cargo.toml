@@ -1,0 +1,30 @@
+[package]
+name = "l2d-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "l2d"
+path = "src/main.rs"
+
+[dependencies]
+l2d-caff.workspace = true
+l2d-xml.workspace = true
+l2d-moc2.workspace = true
+l2d-moc3.workspace = true
+l2d-edit.workspace = true
+l2d-eval.workspace = true
+l2d-render.workspace = true
+l2d-play.workspace = true
+l2d-project.workspace = true
+l2d-psd.workspace = true
+l2d-svg.workspace = true
+gif.workspace = true
+color_quant.workspace = true
+png.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

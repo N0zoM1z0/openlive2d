@@ -1,0 +1,117 @@
+# Classes that occur in animation projects, with the version numbers of 5.3.
+com.live2d.cubism.CETargetVersion$Animation
+com.live2d.cubism.doc.animation.CAnimation 4
+com.live2d.cubism.doc.animation.CSceneSource 3
+com.live2d.cubism.doc.animation.formAnimation.FormAnimationSet
+com.live2d.cubism.doc.animation.formAnimation.FormAnimationSet$FramePosAndForm 1
+com.live2d.cubism.doc.animation.formAnimation.FormAnimationSet$KeyFormsForArtMesh
+com.live2d.cubism.doc.animation.formAnimation.FormAnimationSet$KeyFormsForObject
+com.live2d.cubism.doc.animation.formAnimation.FormAnimationSet$KeyFormsForWarpDeformer
+com.live2d.cubism.doc.animation.movie.core.CMvMovieInfo 3
+com.live2d.cubism.doc.animation.movie.effect.CMvEffect_EyeBlink
+com.live2d.cubism.doc.animation.movie.effect.CMvEffect_FormEdit
+com.live2d.cubism.doc.animation.movie.effect.CMvEffect_GuideImageDefault
+com.live2d.cubism.doc.animation.movie.effect.CMvEffect_LipSync
+com.live2d.cubism.doc.animation.movie.effect.CMvEffect_Live2DParameter
+com.live2d.cubism.doc.animation.movie.effect.CMvEffect_Live2DPartsVisible
+com.live2d.cubism.doc.animation.movie.effect.CMvEffect_ParamCtrlGroups
+com.live2d.cubism.doc.animation.movie.effect.CMvEffect_SceneTrackDefault
+com.live2d.cubism.doc.animation.movie.effect.CMvEffect_SoundDefault
+com.live2d.cubism.doc.animation.movie.effect.CMvEffect_VisualDefault 1
+com.live2d.cubism.doc.animation.movie.effect.CMvParameter_Group 1
+com.live2d.cubism.doc.animation.movie.effect.CMvPart_FormEdit
+com.live2d.cubism.doc.animation.movie.effect.CMv_ParamCtrlGroup
+com.live2d.cubism.doc.animation.movie.effect.CSoundHandler
+com.live2d.cubism.doc.animation.movie.effect.CVisualHandler
+com.live2d.cubism.doc.animation.movie.effect.ICMvEffect
+com.live2d.cubism.doc.animation.movie.effect.attr.CMvAttrF
+com.live2d.cubism.doc.animation.movie.effect.attr.CMvAttrI
+com.live2d.cubism.doc.animation.movie.effect.attr.CMvAttrPt
+com.live2d.cubism.doc.animation.movie.effect.attr.ICMvAttr
+com.live2d.cubism.doc.animation.movie.effect.attr.ICMvAttr$AdaptType
+com.live2d.cubism.doc.animation.movie.effect.attr.value.ACValueSequence
+com.live2d.cubism.doc.animation.movie.effect.attr.value.CBezierCtrlPt 2
+com.live2d.cubism.doc.animation.movie.effect.attr.value.CBezierPt
+com.live2d.cubism.doc.animation.movie.effect.attr.value.CCurveType
+com.live2d.cubism.doc.animation.movie.effect.attr.value.CFixedSequence
+com.live2d.cubism.doc.animation.movie.effect.attr.value.CFrameIndexType
+com.live2d.cubism.doc.animation.movie.effect.attr.value.CIntSequence
+com.live2d.cubism.doc.animation.movie.effect.attr.value.CMutableSequence
+com.live2d.cubism.doc.animation.movie.effect.attr.value.CSeqPt
+com.live2d.cubism.doc.animation.movie.effect.attr.xy.CPtTNS
+com.live2d.cubism.doc.animation.movie.effect.attr.xy.CXY_TNSSequence
+com.live2d.cubism.doc.animation.movie.res.ACResourceEntry
+com.live2d.cubism.doc.animation.movie.res.CResourceData
+com.live2d.cubism.doc.animation.movie.res.CResourceGroup
+com.live2d.cubism.doc.animation.movie.res.CResourceManager
+com.live2d.cubism.doc.animation.movie.track.CMvEffectManager
+com.live2d.cubism.doc.animation.movie.track.CMvTrack_Group_Source
+com.live2d.cubism.doc.animation.movie.track.CMvTrack_GuideImage_Source
+com.live2d.cubism.doc.animation.movie.track.CMvTrack_Image_Source
+com.live2d.cubism.doc.animation.movie.track.CMvTrack_JavaSoundTrack_Source
+com.live2d.cubism.doc.animation.movie.track.CMvTrack_Live2DModel_Source
+com.live2d.cubism.doc.animation.movie.track.CMvTrack_Scene_Source
+com.live2d.cubism.doc.animation.movie.track.ICMvTrack_Linked
+com.live2d.cubism.doc.animation.movie.track.ICMvTrack_Source
+com.live2d.cubism.doc.animation.movie.track.resource.ACResource_File
+com.live2d.cubism.doc.animation.movie.track.resource.CResource_Linked_GuideImages
+com.live2d.cubism.doc.animation.movie.track.resource.CResource_Linked_Image
+com.live2d.cubism.doc.animation.movie.track.resource.CResource_Linked_Model
+com.live2d.cubism.doc.animation.movie.track.resource.CResource_Linked_Sound
+com.live2d.cubism.doc.animation.paramCtrl.CalcGroupInfo
+com.live2d.cubism.doc.animation.paramCtrl.ParamCtrlCalculationOrderSet
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlGroup.ParamCtrlCompositeGuid
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlGroup.ParamCtrlGroup
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlGroup.ParamCtrlGroupSet
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlMarker.AParamCtrlMarkerSource
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlMarker.LineParamCtrlMarkerSource
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlMarker.SinglePointParamCtrlMarkerSource
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlPoint.AObjectParamCtrlPoint
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlPoint.ArtMeshParamCtrlPoint
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlTargetAssessor.AParamCtrlTargetAssessor
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlTargetAssessor.AimParamCtrlTargetAssessor
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlTargetAssessor.AreaPositionParamCtrlTargetAssessor
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlTargetAssessor.DirectionParamCtrlTargetAssessor
+com.live2d.cubism.doc.animation.paramCtrl.paramCtrlTargetAssessor.SinglePointPositionParamCtrlTargetAssessor
+com.live2d.cubism.doc.model.ACForm
+com.live2d.cubism.doc.model.deformer.ACDeformerForm
+com.live2d.cubism.doc.model.deformer.CTrackSourceSet
+com.live2d.cubism.doc.model.deformer.rotation.CRotationDeformerForm 1
+com.live2d.cubism.doc.model.deformer.warp.CWarpDeformerForm
+com.live2d.cubism.doc.model.drawable.ACDrawableForm
+com.live2d.cubism.doc.model.drawable.artMesh.CArtMeshForm
+com.live2d.cubism.doc.model.drawable.artMesh.PointInTriangleD
+com.live2d.cubism.doc.model.id.CAttrId
+com.live2d.cubism.doc.model.id.CDrawableId
+com.live2d.cubism.doc.model.id.CEffectId
+com.live2d.cubism.doc.model.id.CMvParameterGroupId
+com.live2d.cubism.doc.model.id.CParameterId
+com.live2d.cubism.doc.model.id.CPartId
+com.live2d.cubism.doc.model.options.edition.EditorEdition
+com.live2d.cubism.doc.model.parts.CPartForm 2
+com.live2d.cubism.doc.modeling.ui.viewer.sceneBlending.viewerData_SceneBlending.ASceneBlendingData
+com.live2d.cubism.doc.modeling.ui.viewer.sceneBlending.viewerData_SceneBlending.CSceneBlendingSettingsSource
+com.live2d.cubism.doc.modeling.ui.viewer.sceneBlending.viewerData_SceneBlending.PlaylistData
+com.live2d.cubism.doc.modeling.ui.viewer.sceneBlending.viewerData_SceneBlending.PlaylistItemData
+com.live2d.cubism.view.palette.scene.parameterBookmark.ParameterBookmarkLabelCarrierTrackSet
+com.live2d.cubism.view.palette.scene.parameterBookmark.ParameterBookmarkLabelSet
+com.live2d.doc.CoordType
+com.live2d.graphics.CImageCanvas
+com.live2d.graphics3d.type.GRectF
+com.live2d.graphics3d.type.GVector2
+com.live2d.type.CColor
+com.live2d.type.CDeformerGuid
+com.live2d.type.CDrawableGuid
+com.live2d.type.CFloatColor 1
+com.live2d.type.CFormGuid
+com.live2d.type.CParamCtrlPointGuid
+com.live2d.type.CParameterGroupGuid
+com.live2d.type.CParameterGuid
+com.live2d.type.CPartGuid
+com.live2d.type.CPlaylistGuid
+com.live2d.type.CResourceGroupGuid
+com.live2d.type.CResourceGuid
+com.live2d.type.CSceneBlendingSettingsGuid
+com.live2d.type.CSceneGuid
+com.live2d.type.CTrackGuid
+com.live2d.type.ParamCtrlMarkerGuid

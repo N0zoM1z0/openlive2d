@@ -1,0 +1,10 @@
+[
+  {"do": "skin", "mesh": "Tail", "deformers": ["Rotation_1_Tail", "Rotation_2_Tail", "Rotation_3_Tail", "Rotation_4_Tail", "Rotation_5_Tail", "Rotation_6_Tail", "Rotation_7_Tail", "Rotation_8_Tail", "Rotation_9_Tail"]},
+  {"do": "create_pendulum", "name": "Hair Front", "input_preset": "head", "preset": "short hair", "outputs": [{"parameter": "ParamHairFront", "vertex": 1, "scale": 1}]},
+  {"do": "create_pendulum", "name": "Hair Side", "input_preset": "head", "preset": "long hair", "outputs": [{"parameter": "ParamHairSide", "vertex": 1, "scale": 1}]},
+  {"do": "create_pendulum", "name": "Hair Back", "input_preset": "head", "preset": "long hair", "outputs": [{"parameter": "ParamHairBack", "vertex": 1, "scale": 1}]},
+  {"do": "create_pendulum", "name": "Ahoge", "input_preset": "head", "vertices": [{"mobility": 0.95, "delay": 0.6, "acceleration": 2.2, "length": 6}], "outputs": [{"parameter": "ParamAhoge", "vertex": 1, "scale": 1}]},
+  {"do": "create_pendulum", "name": "Cat Ears", "input_preset": "head", "vertices": [{"mobility": 0.9, "delay": 0.5, "acceleration": 2.5, "length": 4}], "outputs": [{"parameter": "ParamCatEarL", "vertex": 1, "scale": 1}, {"parameter": "ParamCatEarR", "vertex": 1, "scale": 1}]},
+  {"do": "create_pendulum", "name": "Strings", "input_preset": "body", "preset": "light clothes", "outputs": [{"parameter": "ParamString", "vertex": 1, "scale": 1}]},
+  {"do": "fit_physics"}
+]
